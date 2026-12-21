@@ -1,0 +1,6 @@
+# Volumes et données locales
+mariadb-data/
+redis-data/
+*.log
+.env
+*.tmp
